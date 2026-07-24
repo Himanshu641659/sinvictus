@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "client": "Global Logistics Corp",
+    "short_desc": "AI-powered real-time tracking & security monitoring",
+    "image": "./assets/images/cameratrack.jpg",
+    "challenge": "Manual monitoring across 15+ logistics centers resulted in delayed threat detection, high security labor costs, and lost inventory.",
+    "solution": "Deployed edge AI cameras with automated object detection, vehicle license plate recognition, and real-time alert dispatching.",
+    "impact": "Achieved 85% reduction in security incident response time and cut annual operational monitoring costs by 40%.",
+    "metric_label": "Response Time Reduction",
+    "metric_value": 85,
+    "currency": "%"
+  },
+  {
+    "id": 2,
+    "client": "Metro Smart Transit",
+    "short_desc": "Centralized CCTV analytics & crowd density control",
+    "image": "./assets/images/real-time-detection.png",
+    "challenge": "High peak-hour congestion at urban transit hubs caused safety bottlenecks and difficulty tracking unauthorized zone access.",
+    "solution": "Integrated intelligent vision analytics onto existing CCTV streams to monitor crowd density and trigger automated flow control alerts.",
+    "impact": "Improved passenger throughput by 32% during rush hours and eliminated unauthorized access in restricted rail zones.",
+    "metric_label": "Throughput Increase",
+    "metric_value": 32,
+    "currency": "%"
+  },
+  {
+    "id": 3,
+    "client": "Apex Manufacturing Ltd",
+    "short_desc": "Automated vision inspection for precision components",
+    "image": "./assets/images/intelligent.png",
+    "challenge": "High defect rates during high-speed CNC machining assembly line due to human visual inspection limits.",
+    "solution": "Implemented sub-millimeter computer vision inspection nodes on conveyor belts with instant automated reject triggers.",
+    "impact": "Reduced assembly line defect leakage to under 0.01% while increasing production throughput by 25%.",
+    "metric_label": "Defect Reduction",
+    "metric_value": 99,
+    "currency": "%"
+  },
+  {
+    "id": 4,
+    "client": "Horizon Retail Chain",
+    "short_desc": "In-store analytics and perimeter intrusion prevention",
+    "image": "./assets/images/businessanalytics.png",
+    "challenge": "Inability to analyze foot-fall traffic heatmaps and high inventory loss due to untracked perimeter breaches after store hours.",
+    "solution": "Installed smart multi-sensor vision analytics providing heatmaps for retail layout optimization alongside after-hours perimeter guarding.",
+    "impact": "Boosted store sales conversion by 18% and reduced inventory shrinkage by 60% in the first quarter.",
+    "metric_label": "Shrinkage Reduction",
+    "metric_value": 60,
+    "currency": "%"
+  }
+]
